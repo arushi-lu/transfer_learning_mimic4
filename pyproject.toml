@@ -1,0 +1,30 @@
+[project]
+name = "transferlearningpark"
+version = "0.1.0"
+description = "CEReBrO transfer learning experiments"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "torch",
+    "tqdm",
+    "gdown",
+    "ipykernel",
+    "braindecode",
+    "vitaldb>=1.6.0",
+]
+
+[tool.uv]
+find-links = ["https://download.pytorch.org/whl/cu128"]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
